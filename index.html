@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07132f">
+<title>آية كل يوم | رفيق القرآن</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap');
+:root{--navy:#07132f;--navy2:#0d2045;--gold:#f3c66b;--teal:#1f9ca5;--white:#f7f8ff;--muted:#b5bfd8;--panel:#102044;--line:#26385f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--white);font-family:Cairo,Arial,sans-serif;background:radial-gradient(circle at 15% 15%,#162b53 0,transparent 26%),radial-gradient(circle at 85% 35%,#10264b 0,transparent 24%),var(--navy);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(1px 1px at 10% 14%,#fff 99%,transparent),radial-gradient(1px 1px at 23% 72%,#fff 99%,transparent),radial-gradient(1px 1px at 48% 31%,#fff 99%,transparent),radial-gradient(1px 1px at 71% 12%,#fff 99%,transparent),radial-gradient(1px 1px at 89% 64%,#fff 99%,transparent),radial-gradient(1px 1px at 65% 88%,#fff 99%,transparent),radial-gradient(1px 1px at 35% 8%,#fff 99%,transparent),radial-gradient(1px 1px at 4% 55%,#fff 99%,transparent);background-size:330px 260px;z-index:-1}
+header{height:72px;padding:0 clamp(16px,5vw,64px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff15;background:#07132fbb;backdrop-filter:blur(12px);position:sticky;top:0;z-index:10}
+.brand{display:flex;align-items:center;gap:10px}.logo{width:38px;height:38px;border-radius:13px;background:linear-gradient(145deg,#f6d78d,#bc873b);color:#102044;display:grid;place-items:center;font-size:23px}.brand b{font-size:16px;display:block}.brand small{font-size:10px;color:var(--muted)}
+nav{display:flex;gap:8px}nav button{border:0;background:transparent;color:#c8d1e7;font:600 12px Cairo;padding:9px 12px;border-radius:10px}nav button.active,nav button:hover{background:#ffffff12;color:var(--gold)}
+main{width:min(1100px,94vw);margin:0 auto;padding:34px 0 70px}.hero{text-align:center;padding:12px 0 25px}.eyebrow{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.4px}.hero h1{font:700 clamp(32px,5vw,48px) Amiri,serif;margin:7px 0 2px}.hero p{color:var(--muted);font-size:13px;margin:0}
+.panel{background:linear-gradient(145deg,#12254bdf,#0d1d3ddd);border:1px solid #ffffff18;border-radius:23px;box-shadow:0 18px 60px #0003}
+.today{padding:clamp(18px,3vw,30px);margin-top:22px}.topline{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--muted);font-size:12px}.pill{border:1px solid #d6b66a55;color:var(--gold);border-radius:30px;padding:5px 12px;font-size:11px}
+.verse{font:400 clamp(25px,4vw,37px)/2.05 Amiri,serif;text-align:center;margin:23px auto 12px;max-width:900px;color:#fff7e8}.ref{text-align:center;color:#b9c5dd;font-size:12px}.controls{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:18px}
+button,select,input{font-family:inherit}button{cursor:pointer}.btn{border:1px solid #ffffff20;background:#ffffff0c;color:#f5f7ff;border-radius:12px;padding:10px 15px;font-size:12px;font-weight:700}.btn.primary{background:linear-gradient(135deg,#e9c779,#c69648);color:#17213c;border:0}.btn:disabled{opacity:.45;cursor:not-allowed}
+.section{margin-top:38px}.sectionhead{display:flex;align-items:center;gap:12px;margin-bottom:15px}.num{color:var(--gold);font-weight:800;font-size:22px}.sectionhead h2{font-size:20px;margin:0}.sectionhead p{font-size:11px;color:var(--muted);margin:2px 0 0}
+.reader{padding:20px}.reader-tools{display:grid;grid-template-columns:1fr 1fr auto;gap:9px}.reader-tools select{width:100%}.reader-list{margin-top:14px;max-height:420px;overflow:auto;padding-left:3px}.ayah-row{padding:13px 12px;border-bottom:1px solid #ffffff12;display:flex;gap:12px;align-items:flex-start}.ayah-row .arabic{font:24px/1.9 Amiri,serif;flex:1}.ayah-row .smallref{color:var(--gold);font-size:11px;white-space:nowrap;padding-top:10px}
+.note{margin-top:28px;padding:17px 20px;display:flex;gap:12px;align-items:flex-start;color:#d5dced;font-size:11px;line-height:1.9}.note strong{color:var(--gold)}
+.status{font-size:11px;color:#f2d18b;text-align:center;min-height:20px;margin-top:12px}
+.hidden{display:none!important}.tabs{display:flex;gap:7px;justify-content:center;margin-top:20px}.tabs button{border-radius:30px;padding:8px 17px}
+footer{text-align:center;color:#8795b4;font-size:10px;padding:28px 10px}
+@media(max-width:700px){header{height:64px;padding:0 13px}nav button{font-size:10px;padding:8px}.brand b{font-size:14px}.brand small{font-size:9px}main{width:92vw;padding-top:25px}.story{grid-template-columns:1fr}</style>
+
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#07132f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="آية كل يوم">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+\n</head>
+<body>
+<header>
+ <div class="brand"><div class="logo">۞</div><div><b>آية كل يوم</b><small>رحلة هادئة مع القرآن الكريم</small></div></div>
+ <nav><button class="active" data-tab="daily">آية اليوم</button><button data-tab="reader">المصحف</button></nav>
+</header>
+<main>
+<section id="dailyView">
+ <div class="hero"><div class="eyebrow">وَرِدُكَ اليَوْمِيّ</div><h1>كل يوم، آية تقرّبك</h1><p>السور القصيرة (15 آية أو أقل) كاملة بتفسيرها، والسور الأطول آية كل يوم.</p></div>
+ <section class="panel today">
+  <div class="topline"><span id="dateLabel">آية اليوم</span><span class="pill">النص القرآني الموثق</span></div>
+  <div class="verse" id="verseText">جاري تحميل الآية من مصدر القرآن...</div>
+  <div class="ref" id="verseRef"></div>
+  <div class="controls">
+   <select id="reciterSelect" aria-label="اختر القارئ" title="قارئ الآية">
+    <option value="minshawi">الشيخ محمد صديق المنشاوي</option>
+    <option value="yasser">الشيخ ياسر الدوسري</option>
+   </select>
+   <button class="btn primary" id="reciteBtn" disabled>▶ استمع للتلاوة</button>
+   <button class="btn" id="nextBtn" disabled>آيات تالية ←</button>
+   <button class="btn" id="todayBtn">آية اليوم</button>
+  </div>
+  <div class="status" id="status"></div>
+ </section>
+ <section class="section">
+  <div class="sectionhead"><span class="num">01</span><div><h2>تفسير الآيات</h2><p>التفسير الميسّر — يُعرض منفصلًا عن نص الآية</p></div></div>
+  <div class="panel"><div class="explain">
+    <div class="speech-tag">التفسير الميسّر</div>
+    <div class="speech" id="tafsirText">بعد تحميل الورد، سيظهر هنا التفسير الميسّر لكل آية.</div>
+    <div class="source" id="tafsirSource">المصدر: التفسير الميسّر — مجمع الملك فهد لطباعة المصحف الشريف. عبر AlQuran Cloud.</div>
+   </div>
+  </div>
+ </section>
+ <div class="note panel"><span style="font-size:20px;color:var(--gold)">✦</span><div><strong>تنبيه مهم:</strong> الآيات تُجلب كما هي من مصدر رقمي للمصحف، ولا يعيد الموقع توليدها أو تعديل تشكيلها. التفسير معروض في مساحة مستقلة وباسم مصدره. لا يتم تصنيف الآيات على أنها قصة تلقائيًا دون مراجعة علمية.</div></div>
+</section>
+
+<section id="readerView" class="hidden">
+ <div class="hero"><div class="eyebrow">المصحف الشريف</div><h1>اقرأ من حيث شئت</h1><p>اختر السورة والآية، واستمع إلى التلاوة.</p></div>
+ <div class="panel reader">
+  <div class="reader-tools">
+   <select id="surahSelect" aria-label="اختر السورة"><option>تحميل السور...</option></select>
+   <select id="ayahSelect" aria-label="اختر الآية"><option>اختر الآية</option></select>
+   <button class="btn primary" id="openAyahBtn">عرض الآية</button>
+  </div>
+  <div class="reader-list" id="readerList"><p style="color:#b5bfd8;text-align:center">اختر سورة لعرض آياتها.</p></div>
+ </div>
+</section>
+<footer>مصادر البيانات: AlQuran Cloud — نص quran-uthmani، التفسير ar.muyassar، والتلاوة ar.alafasy. راجع شروط المصادر قبل النشر العام.</footer>
+</main>
+<script>
+const API='https://api.alquran.cloud/v1';
+const $=id=>document.getElementById(id);
+let currentGlobal=1,currentGroup=[],currentAudio=null,surahs=[],dailyUnits=[];
+const DAY_MS=86400000;
+function dailyOffset(){const d=new Date();const today=Date.UTC(d.getFullYear(),d.getMonth(),d.getDate());const start=Date.UTC(2026,11,23);return Math.max(0,Math.floor((today-start)/DAY_MS));}
+function buildDailyUnits(){
+ dailyUnits=[];let globalStart=1;
+ for(const s of surahs){
+  if(s.numberOfAyahs<=15){dailyUnits.push({whole:true,surahNumber:s.number,startGlobal:globalStart,count:s.numberOfAyahs});}
+  else{for(let i=0;i<s.numberOfAyahs;i++)dailyUnits.push({whole:false,surahNumber:s.number,globalNumber:globalStart+i,count:1});}
+  globalStart+=s.numberOfAyahs;
+ }
+}
+function dailyUnitAt(offset=0){return dailyUnits[((offset%dailyUnits.length)+dailyUnits.length)%dailyUnits.length];}
+async function loadDaily(offset=dailyOffset()){
+ if(!dailyUnits.length){setStatus('جاري تجهيز ترتيب الورد اليومي...');return;}
+ const unit=dailyUnitAt(offset);
+ if(unit.whole){await loadWholeSurah(unit.surahNumber,true,offset);}else{await loadVerse(unit.globalNumber,true,false,true,offset);}
+}
+function setStatus(msg){$('status').textContent=msg||''}
+async function api(path){const r=await fetch(API+path,{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const j=await r.json();if(j.code!==200)throw new Error(j.status||'API error');return j.data}
+async function loadVerse(globalNo,fromDaily=false,wholeSurah=false,singleOnly=false,dailyOffsetValue=null){
+ stopAll();setStatus('جاري تحميل الآية والتفسير...');
+ $('verseText').textContent='جاري تحميل النص القرآني...';$('tafsirText').textContent='جاري تحميل التفسير الموثوق...';
+ try{
+  const base=await api(`/ayah/${globalNo}/quran-uthmani`);
+  const group=[base];
+  const words=base.text.trim().split(/\s+/).length;
+  // In daily mode, long surahs are shown one ayah at a time.
+  if(!singleOnly && words<8 && base.numberInSurah < base.surah.numberOfAyahs){
+    const nextNo=globalNo+1;
+    const next=await api(`/ayah/${nextNo}/quran-uthmani`);
+    if(next.surah.number===base.surah.number)group.push(next);
+  }
+  currentGlobal=globalNo;currentGroup=group;
+  $('verseText').textContent=group.map(v=>v.text).join(' ۞ ');
+  $('verseRef').textContent=`سورة ${base.surah.name} — الآيات ${base.numberInSurah}${group.length>1?'–'+group[group.length-1].numberInSurah:''}`;
+  $('dateLabel').textContent=fromDaily?'وِرد اليوم':'مقطع من المصحف';
+  $('reciteBtn').disabled=false;$('nextBtn').disabled=false;
+  const tafsirs=await Promise.all(group.map(v=>api(`/ayah/${v.number}/ar.muyassar`)));
+  $('tafsirText').textContent=tafsirs.map((t,i)=>`${group.length>1?'الآية '+group[i].numberInSurah+': ':''}${t.text}`).join('\n\n');
+  
+  setStatus('');
+  $('reciteBtn').onclick=()=>playRecitation(group);
+  $('nextBtn').onclick=()=>fromDaily?loadDaily((dailyOffsetValue===null?dailyOffset():dailyOffsetValue)+1):loadVerse(group[group.length-1].number+1,false);
+ }catch(e){
+  $('verseText').textContent='تعذر تحميل المحتوى حاليًا. تأكد من اتصال الإنترنت ثم اضغط «آية اليوم» للمحاولة مرة أخرى.';
+  $('tafsirText').textContent='لم يتم عرض تفسير غير متحقق منه. أعد المحاولة عند عودة الاتصال.';
+  $('reciteBtn').disabled=true;$('nextBtn').disabled=true;
+  setStatus('مشكلة اتصال بمصدر القرآن: '+e.message);
+ }
+}
+async function loadWholeSurah(surahNumber,fromDaily=true,dailyOffsetValue=dailyOffset()){
+ stopAll();setStatus('جاري تحميل السورة كاملة وتفسير آياتها...');
+ $('verseText').textContent='جاري تحميل السورة كاملة...';$('tafsirText').textContent='جاري تحميل التفسير الميسّر...';
+ try{
+  const data=await api(`/surah/${surahNumber}/quran-uthmani`);
+  const group=data.ayahs;currentGlobal=group[0].number;currentGroup=group;
+  $('verseText').textContent=group.map(v=>v.text).join(' ۞ ');
+  $('verseRef').textContent=`سورة ${data.name} — كاملة (${data.numberOfAyahs} آية)`;
+  $('dateLabel').textContent=fromDaily?'وِرد اليوم — السورة كاملة':'السورة كاملة';
+  $('reciteBtn').disabled=false;$('nextBtn').disabled=false;
+  const tafsirs=await Promise.all(group.map(v=>api(`/ayah/${v.number}/ar.muyassar`)));
+  $('tafsirText').textContent=tafsirs.map((t,i)=>`الآية ${group[i].numberInSurah}: ${t.text}`).join('\n\n');
+  $('reciteBtn').onclick=()=>playRecitation(group);
+  $('nextBtn').onclick=()=>fromDaily?loadDaily(dailyOffsetValue+1):loadVerse(group[group.length-1].number+1,false);
+  setStatus('');
+ }catch(e){
+  $('verseText').textContent='تعذر تحميل السورة حاليًا. تأكد من اتصال الإنترنت ثم أعد المحاولة.';
+  $('tafsirText').textContent='لم يتم عرض تفسير غير متحقق منه. أعد المحاولة عند عودة الاتصال.';
+  $('reciteBtn').disabled=true;$('nextBtn').disabled=true;setStatus('مشكلة اتصال بمصدر القرآن: '+e.message);
+ }
+}
+function padded3(n){return String(n).padStart(3,'0')}
+function recitationUrl(ayah){
+ const s=padded3(ayah.surah.number),a=padded3(ayah.numberInSurah);
+ const reciter=$('reciterSelect').value;
+ if(reciter==='minshawi') return `https://cdn.mp3quran.net/verse/data/Minshawy_Murattal_128kbps/${s}${a}.mp3`;
+ return `https://quranapi.pages.dev/api/audio/${ayah.surah.number}/${ayah.numberInSurah}.json`;
+}
+async function playRecitation(group){
+ stopAll();setStatus('جاري تجهيز التلاوة...');
+ try{
+  const reciter=$('reciterSelect').value;
+  const urls=[];
+  for(const ayah of group){
+   if(reciter==='minshawi'){
+    urls.push(recitationUrl(ayah));
+   }else{
+    const r=await fetch(recitationUrl(ayah));
+    if(!r.ok) throw new Error('تعذر جلب رابط التلاوة');
+    const data=await r.json();
+    if(!data['4']?.url) throw new Error('التلاوة غير متاحة لهذه الآية');
+    urls.push(data['4'].url);
+   }
+  }
+  let i=0;
+  const playNext=()=>{
+   if(i>=urls.length){currentAudio=null;setStatus('انتهت التلاوة');return}
+   const audio=new Audio(urls[i++]);currentAudio=audio;
+   audio.onended=playNext;
+   audio.onerror=()=>{currentAudio=null;setStatus('تعذر تشغيل التلاوة. جرّب الاتصال أو القارئ الآخر.')};
+   audio.play().catch(()=>setStatus('اضغط تشغيل مرة أخرى للسماح بتشغيل الصوت.'));
+  };
+  playNext();
+  setStatus('تستمع الآن إلى تلاوة '+(reciter==='minshawi'?'الشيخ محمد صديق المنشاوي':'الشيخ ياسر الدوسري'));
+ }catch(e){setStatus('تعذر تشغيل التلاوة الآن. '+e.message)}
+}
+function stopAll(){if(currentAudio){currentAudio.pause();currentAudio=null}}
+$('todayBtn').addEventListener('click',()=>loadDaily());
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b));
+ $('dailyView').classList.toggle('hidden',b.dataset.tab!=='daily');$('readerView').classList.toggle('hidden',b.dataset.tab!=='reader');
+}));
+async function initReader(){
+ try{
+  surahs=await api('/surah');buildDailyUnits();$('surahSelect').innerHTML='';
+  surahs.forEach(s=>{const o=document.createElement('option');o.value=s.number;o.textContent=`${s.number}. ${s.name}`;$('surahSelect').appendChild(o)});
+  await loadSurah(1);
+ }catch(e){$('readerList').textContent='تعذر تحميل قائمة السور. تحقق من الإنترنت.'}
+}
+async function loadSurah(n){
+ try{
+  const data=await api(`/surah/${n}/quran-uthmani`);
+  $('ayahSelect').innerHTML='';data.ayahs.forEach(a=>{const o=document.createElement('option');o.value=a.number;o.textContent=`الآية ${a.numberInSurah}`;$('ayahSelect').appendChild(o)});
+  $('readerList').innerHTML='';
+  data.ayahs.forEach(a=>{
+   const row=document.createElement('div');row.className='ayah-row';
+   const tx=document.createElement('div');tx.className='arabic';tx.textContent=a.text;
+   const ref=document.createElement('div');ref.className='smallref';ref.textContent=`${a.numberInSurah}`;
+   row.append(tx,ref);row.addEventListener('click',()=>{loadVerse(a.number,false);document.querySelector('[data-tab="daily"]').click();window.scrollTo({top:0,behavior:'smooth'})});
+   $('readerList').appendChild(row);
+  });
+ }catch(e){$('readerList').textContent='تعذر تحميل السورة الآن.'}
+}
+$('surahSelect').addEventListener('change',e=>loadSurah(e.target.value));
+$('openAyahBtn').addEventListener('click',()=>{const n=Number($('ayahSelect').value);if(n) {loadVerse(n,false);document.querySelector('[data-tab="daily"]').click();window.scrollTo({top:0,behavior:'smooth'})}});
+$('dateLabel').textContent='وِرد يوم '+new Intl.DateTimeFormat('ar-EG',{dateStyle:'full'}).format(new Date());
+initReader().then(()=>loadDaily());
+</script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js').catch(err => {
+      console.warn('تعذر تسجيل Service Worker:', err);
+    });
+  });
+}
+</script>
+\n</body></html>
